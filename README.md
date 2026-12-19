@@ -2,7 +2,7 @@
 
 <p align="center">
   <a href="https://git.io/typing-svg">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=58A6FF&center=true&vCenter=true&width=600&lines=Forward-Deployed+ Engineer+Software+Engineer+%7C+AI+Engineer;Machine+Learning+Engineer;Biomedical+Engineer+turned+coder;Builder+of+AI-powered+tools+%F0%9F%A4%96" alt="Typing SVG" />
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=58A6FF&center=true&vCenter=true&width=600&lines=Forward+Deployed+Engineer;Software+Engineer+%7C+AI+Engineer;Machine+Learning+Engineer;Biomedical+Engineer+turned+coder;Builder+of+AI-powered+tools+%F0%9F%A4%96" alt="Typing SVG" />
   </a>
 </p>
 
