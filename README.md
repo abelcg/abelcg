@@ -2,12 +2,12 @@
 
 <p align="center">
   <a href="https://git.io/typing-svg">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=58A6FF&center=true&vCenter=true&width=600&lines=Software+Engineer+%7C+AI+Engineer;Machine+Learning+Engineer;Biomedical+Engineer+turned+coder;Builder+of+AI-powered+tools+%F0%9F%A4%96" alt="Typing SVG" />
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=58A6FF&center=true&vCenter=true&width=600&lines=Forward-Deployed+ Engineer+Software+Engineer+%7C+AI+Engineer;Machine+Learning+Engineer;Biomedical+Engineer+turned+coder;Builder+of+AI-powered+tools+%F0%9F%A4%96" alt="Typing SVG" />
   </a>
 </p>
 
 <p align="center">
-  💻 <strong>Software Engineer · AI Engineer · ML Engineer</strong><br/>
+  💻 <strong> Forward-Deployed Engineer · AI Engineer · Software Engineer · ML Engineer</strong><br/>
   🌎 San Miguel de Tucumán, Argentina &nbsp;|&nbsp; Remote Collaborator<br/>
   📬 <a href="mailto:abelcg86@gmail.com">abelcg86@gmail.com</a>
 </p>
@@ -28,7 +28,7 @@
 
 ## 🧠 About Me
 
-I'm a **Software Engineer**, **AI Engineer** and **Machine Learning Engineer** with 5+ years of experience building end-to-end solutions that blend modern web development with applied AI. My background in **Biomedical Engineering** gives me a unique edge in analytical thinking and problem-solving.
+I'm a **Forward-Deployed Engineer**, **AI Engineer**, **Software Engineer**, and **Machine Learning Engineer** with 6+ years of experience building end-to-end solutions that blend modern web development with applied AI. My background in **Biomedical Engineering** gives me a unique edge in analytical thinking and problem-solving.
 
 I've shipped predictive models, AI-powered automations, web platforms, and business intelligence dashboards — working across hospital environments, software factories, and direct client projects. Currently, I'm focused on **AI-powered tools and automations for small and medium-sized businesses**, using n8n, WhatsApp Cloud API, and LLMs to transform how SMBs operate.
 
